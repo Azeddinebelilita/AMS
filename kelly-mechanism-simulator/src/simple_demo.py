@@ -218,7 +218,7 @@ def plot_convergence(results):
 if __name__ == "__main__":
     # Run simulation
     results = run_simple_simulation(
-        num_players=5,
+        num_players=3,
         total_resources=100.0,
         alpha=1,  # Proportional fairness (Kelly mechanism)
         lambda_price=1.0,
